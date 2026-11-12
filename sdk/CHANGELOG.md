@@ -1,5 +1,13 @@
 # `@mcpjam/sdk` changelog
 
+## 10.5.1
+
+### Patch Changes
+
+- [#7386](https://github.com/MCPJam/inspector/pull/7386) [`626d8a9`](https://github.com/MCPJam/inspector/commit/626d8a95fafe523ad6a85e0037cf3bc087ad654e) Thanks [@ignaciojimenezr](https://github.com/ignaciojimenezr)! - Claude Haiku 5.5 is selectable with your own Anthropic key, and the SDK sends it to Anthropic as `claude-haiku-5-5`.
+
+- [#7386](https://github.com/MCPJam/inspector/pull/7386) [`626d8a9`](https://github.com/MCPJam/inspector/commit/626d8a95fafe523ad6a85e0037cf3bc087ad654e) Thanks [@ignaciojimenezr](https://github.com/ignaciojimenezr)! - Host templates now default to current, cheap models. Gemini uses `google/gemini-3.8-flash` (it named `google/gemini-3-pro`, which MCPJam does not serve). Claude, Claude Desktop, Cursor, VS Code, AgentCore, Cline and Notion use `anthropic/claude-haiku-5.5`. ChatGPT, Copilot, Copilot CLI, Goose, Slack, n8n and Perplexity use `openai/gpt-6-luna`. Mistral uses `mistralai/mistral-small-2603`.
+
 ## 10.5.0
 
 ### Minor Changes
